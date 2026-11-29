@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BurgerStock | Inventario</title>
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+  <header class="encabezado">
+    <div class="contenedor">
+      <h1>BurgerStock</h1>
+      <p>Sistema sencillo de control de inventario</p>
+    </div>
+  </header>
+  <main class="contenedor contenido">
+    <section class="tarjeta">
+      <h2 id="titulo-formulario">Registrar producto</h2>
+      <form id="formulario-producto">
+        <input type="text" id="nombre" placeholder="Nombre del producto" maxlength="50" required>
+        <input type="number" id="cantidad" placeholder="Cantidad" min="0" step="1" required>
+        <input type="number" id="precio" placeholder="Precio ($)" min="0.01" step="0.01" required>
+        <div class="acciones-formulario">
+          <button type="submit" id="boton-guardar">Guardar producto</button>
+          <button type="button" id="boton-cancelar" class="secundario oculto">Cancelar</button>
+        </div>
+      </form>
+    </section>
+    <section class="tarjeta">
+      <div class="encabezado-inventario">
+        <div>
+          <h2>Inventario de productos</h2>
+          <p class="ayuda">Registra y administra los productos del negocio.</p>
+        </div>
+        <input type="search" id="busqueda" placeholder="Buscar producto...">
+      </div>
+      <div class="tabla-contenedor">
+        <table>
+          <thead><tr><th>Producto</th><th>Cantidad</th><th>Precio</th><th>Acciones</th></tr></thead>
+          <tbody id="tabla-productos"></tbody>
+        </table>
+      </div>
+      <p id="mensaje-vacio" class="mensaje-vacio oculto">No hay productos para mostrar.</p>
+      <p id="total-productos" class="total-productos"></p>
+    </section>
+  </main>
+  <footer><p>BurgerStock · Proyecto académico para practicar Git</p></footer>
+  <script src="inventario.js"></script>
+</body>
+</html>

@@ -1,0 +1,37 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Arial, Helvetica, sans-serif; color: #263238; background: #f1f4f8; }
+.contenedor { width: min(1000px, 92%); margin: 0 auto; }
+.encabezado { background: #173b63; color: white; padding: 22px 0; }
+.encabezado h1 { margin: 0 0 5px; font-size: 27px; }
+.encabezado p { margin: 0; color: #dce8f4; font-size: 14px; }
+.contenido { padding: 28px 0 40px; }
+.tarjeta { background: white; padding: 24px; margin-bottom: 20px; border-radius: 9px; box-shadow: 0 3px 12px rgba(20,45,70,.08); }
+h2 { margin: 0 0 18px; font-size: 20px; }
+form { display: grid; grid-template-columns: 2fr 1fr 1fr auto; gap: 10px; }
+input { width: 100%; padding: 11px 12px; border: 1px solid #cbd5df; border-radius: 5px; font-size: 14px; }
+input:focus { outline: 2px solid #b8d5f2; border-color: #3478bd; }
+button { border: 0; border-radius: 5px; padding: 10px 14px; background: #2868c7; color: white; font-size: 14px; cursor: pointer; }
+button:hover { filter: brightness(.93); }
+.acciones-formulario { display: flex; gap: 8px; }
+button.secundario { background: #667788; }
+button.editar { background: #2868c7; margin-right: 5px; }
+button.eliminar { background: #d64545; }
+.encabezado-inventario { display: flex; justify-content: space-between; align-items: center; gap: 16px; margin-bottom: 16px; }
+.encabezado-inventario h2 { margin-bottom: 5px; }
+.ayuda { margin: 0; color: #687887; font-size: 13px; }
+#busqueda { max-width: 240px; }
+.tabla-contenedor { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; min-width: 590px; }
+th { background: #e5edf6; text-align: left; font-weight: 600; }
+th, td { padding: 13px 12px; border-bottom: 1px solid #e6ebf0; font-size: 14px; }
+tbody tr:hover { background: #f8fafc; }
+.mensaje-vacio { padding: 18px 0 0; color: #687887; text-align: center; }
+.total-productos { margin: 16px 0 0; color: #526474; font-size: 13px; }
+.oculto { display: none; }
+footer { padding: 18px; text-align: center; color: #687887; font-size: 12px; }
+@media (max-width: 760px) {
+  form { grid-template-columns: 1fr; }
+  .encabezado-inventario { align-items: stretch; flex-direction: column; }
+  #busqueda { max-width: none; }
+  .tarjeta { padding: 18px; }
+}
