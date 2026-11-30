@@ -1,7 +1,7 @@
 * { box-sizing: border-box; }
 body { margin: 0; font-family: Arial, Helvetica, sans-serif; color: #263238; background: #f1f4f8; }
 .contenedor { width: min(1000px, 92%); margin: 0 auto; }
-.encabezado { background: #173b63; color: white; padding: 22px 0; }
+.encabezado { background: #18416f; color: white; padding: 22px 0; }
 .encabezado h1 { margin: 0 0 5px; font-size: 27px; }
 .encabezado p { margin: 0; color: #dce8f4; font-size: 14px; }
 .contenido { padding: 28px 0 40px; }
